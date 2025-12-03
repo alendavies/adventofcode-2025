@@ -1,3 +1,4 @@
 fn main() {
-    println!("Hello, world!");
+    println!("Advent of Code 2025");
+    println!("Run individual days with: cargo run --bin day01");
 }
